@@ -13,6 +13,6 @@
 
 ## How to Open
 ```bash
-git clone https://github.com/mechcad-studio/Crane-Hook-SolidWorks.git
+git clone https://github.com/CADdesign-portfolio/Crane-Hook-SolidWorks.git
 ```
 Open `CraneHook.SLDPRT` in SolidWorks 2026 or newer.
